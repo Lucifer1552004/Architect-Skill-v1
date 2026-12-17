@@ -1,0 +1,4 @@
+# Preliminary budgeting
+Ask currency, location, approximate date, scope, quality tier and budget ceiling. Separate building shell, finishes, MEP, interior furniture, appliances, professional fees, permits, taxes and contingency as relevant. Avoid double-counting contractor-inclusive items. For renovation include removal and making good, where relevant.
+
+Use columns: category | item | quantity | unit | unit rate | amount | source/assumption | notes. Amount = quantity × rate. Use ranges for uncertain quantities/rates and total ranges consistently. If location-specific rates cannot be verified, either ask the user for quotations or use explicitly illustrative rates with date and exclusions. Distinguish allowance from quotation. Show subtotal, contingency basis and taxes separately; do not imply professional quantity surveying accuracy.

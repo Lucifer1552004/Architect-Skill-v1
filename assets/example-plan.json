@@ -1,0 +1,130 @@
+{
+  "title": "Illustrative two-room studio \u2014 sample only",
+  "unit": "ft",
+  "north": "N",
+  "road": "S",
+  "plot": {
+    "w": 32,
+    "d": 28
+  },
+  "floors": [
+    {
+      "name": "Ground floor",
+      "height": 9,
+      "envelope": {
+        "x": 3,
+        "y": 3,
+        "w": 26,
+        "d": 22
+      },
+      "rooms": [
+        {
+          "name": "Living / kitchen",
+          "x": 4,
+          "y": 4,
+          "w": 13,
+          "d": 20,
+          "color": "#E9D9BD",
+          "openings": [
+            {
+              "edge": "S",
+              "offset": 5,
+              "width": 3,
+              "type": "door"
+            },
+            {
+              "edge": "W",
+              "offset": 4,
+              "width": 4,
+              "type": "window"
+            },
+            {
+              "edge": "E",
+              "offset": 7,
+              "width": 3,
+              "type": "door"
+            },
+            {
+              "edge": "E",
+              "offset": 14.5,
+              "width": 3,
+              "type": "door"
+            }
+          ],
+          "furniture": [
+            {
+              "name": "Sofa",
+              "x": 5,
+              "y": 7,
+              "w": 3,
+              "d": 6
+            },
+            {
+              "name": "Counter",
+              "x": 5,
+              "y": 20,
+              "w": 10,
+              "d": 2
+            }
+          ]
+        },
+        {
+          "name": "Bedroom",
+          "x": 17.5,
+          "y": 4,
+          "w": 10.5,
+          "d": 12,
+          "color": "#D8E3D7",
+          "openings": [
+            {
+              "edge": "W",
+              "offset": 7,
+              "width": 3,
+              "type": "door"
+            },
+            {
+              "edge": "E",
+              "offset": 3,
+              "width": 4,
+              "type": "window"
+            }
+          ],
+          "furniture": [
+            {
+              "name": "Bed",
+              "x": 20,
+              "y": 5,
+              "w": 5,
+              "d": 6.5
+            }
+          ]
+        },
+        {
+          "name": "Bath",
+          "x": 17.5,
+          "y": 16.5,
+          "w": 10.5,
+          "d": 7.5,
+          "color": "#D6E6ED",
+          "openings": [
+            {
+              "edge": "W",
+              "offset": 2,
+              "width": 3,
+              "type": "door"
+            }
+          ],
+          "furniture": [
+            {
+              "name": "Vanity",
+              "x": 24,
+              "y": 17,
+              "w": 3,
+              "d": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
